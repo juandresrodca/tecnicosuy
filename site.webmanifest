@@ -1,0 +1,11 @@
+{
+  "name": "Técnicos UY",
+  "short_name": "Técnicos UY",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "theme_color": "#08131A",
+  "background_color": "#08131A",
+  "display": "standalone",
+  "start_url": "/"
+}
