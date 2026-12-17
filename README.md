@@ -7,7 +7,7 @@ enterprise, Intel / SAP).
 🔗 **En vivo:** [tecnicosuy.com.uy](https://tecnicosuy.com.uy/)
 
 La web funciona como **capa de credibilidad**: convierte a quien llega desde propuestas de
-Workana/Upwork, LinkedIn y WhatsApp, priorizando confianza, claridad y un CTA directo a WhatsApp.
+Workana/Upwork, LinkedIn y WhatsApp, priorizando confianza, claridad y un CTA directo al email soporte@tecnicosuy.com.uy, sin exponer un número de teléfono.
 
 ## Stack
 
