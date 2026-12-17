@@ -292,6 +292,7 @@ footer a:hover{color:var(--celeste)}
   "name": "Técnicos UY",
   "description": "Soporte técnico, Microsoft 365, ciberseguridad y automatización en remoto para pymes de Uruguay y LATAM.",
   "url": "https://tecnicosuy.com.uy/",
+  "email": "soporte@tecnicosuy.com.uy",
   "image": "https://tecnicosuy.com.uy/og-image.png",
   "priceRange": "$$",
   "areaServed": [
@@ -352,7 +353,7 @@ footer a:hover{color:var(--celeste)}
     {
       "@type": "Question",
       "name": "¿Cómo empezamos?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Me escribís por WhatsApp o email contándome tu problema o lo que querés mejorar. Te respondo el mismo día hábil con una lectura honesta: si lo puedo resolver, cuánto cuesta y en cuánto tiempo. Si no soy la persona indicada, también te lo digo." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Me escribís a soporte@tecnicosuy.com.uy o por LinkedIn contándome tu problema o lo que querés mejorar. Te respondo el mismo día hábil con una lectura honesta: si lo puedo resolver, cuánto cuesta y en cuánto tiempo. Si no soy la persona indicada, también te lo digo." }
     }
   ]
 }
@@ -561,7 +562,7 @@ footer a:hover{color:var(--celeste)}
       </details>
       <details class="qa">
         <summary>¿Cómo empezamos?</summary>
-        <p class="ans">Me escribís por WhatsApp o email contándome tu problema o lo que querés mejorar. Te respondo el mismo día hábil con una lectura honesta: si lo puedo resolver, cuánto cuesta y en cuánto tiempo. Si no soy la persona indicada, también te lo digo.</p>
+        <p class="ans">Me escribís a soporte@tecnicosuy.com.uy o por LinkedIn contándome tu problema o lo que querés mejorar. Te respondo el mismo día hábil con una lectura honesta: si lo puedo resolver, cuánto cuesta y en cuánto tiempo. Si no soy la persona indicada, también te lo digo.</p>
       </details>
     </div>
   </div>
@@ -593,11 +594,8 @@ footer a:hover{color:var(--celeste)}
         <h2>Contame qué necesita tu empresa</h2>
         <p>Primera conversación sin costo. Me decís tu problema, te digo si puedo resolverlo, cuánto cuesta y en cuánto tiempo. Sin vueltas.</p>
         <div class="contact-cta">
-          <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener noreferrer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5 0a6.5 6.5 0 0 1-1.9-1.2 7.3 7.3 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.1.1-.3.2-.4s0-.3 0-.4-.5-1.3-.7-1.8-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
-            Escribime por WhatsApp
-          </a>
-          <a class="btn btn-ghost" id="mailBtn" href="#">Enviar un email</a>
+          <a class="btn btn-primary" id="mailBtn" href="#">Escribime a soporte@tecnicosuy.com.uy</a>
+          <a class="btn btn-ghost" id="linkedinBtn" href="#" target="_blank" rel="noopener noreferrer">Contactame por LinkedIn</a>
         </div>
         <small><span class="ping" aria-hidden="true"></span><span id="locLine">Disponible en remoto · Respuesta el mismo día hábil</span></small>
       </div>
@@ -624,10 +622,8 @@ footer a:hover{color:var(--celeste)}
    CONFIG, cambiá estos datos y listo.
    ════════════════════════════════════════════════════════════ */
 const CFG = {
-  whatsapp: "59899000000",                 // ←  número con código país, sin + ni espacios
-  email:    "hola@tecnicosuy.com.uy",       // ←  email
+  email:    "soporte@tecnicosuy.com.uy",    // ←  email de contacto
   linkedin: "https://www.linkedin.com/in/juan-andres-rodriguez-itil", //  LinkedIn
-  waMessage:"Hola Juan, vi tu web Técnicos UY y quería consultarte por", // mensaje pre-cargado de WhatsApp
   location: "Disponible en remoto · Respuesta el mismo día hábil"
 };
 
@@ -691,11 +687,10 @@ PROJECTS.forEach(p=>{
 });
 
 /* ── wire up contact ── */
-const waHref="https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(CFG.waMessage+" ");
-document.getElementById('waBtn').href=waHref;
 document.getElementById('heroWa').href="#contacto";
-const mailHref="mailto:"+CFG.email+"?subject="+encodeURIComponent("Consulta · Técnicos UY");
+const mailHref="mailto:"+CFG.email+"?subject="+encodeURIComponent("Consulta · Técnicos UY")+"&body="+encodeURIComponent("Hola Juan, vi tu web Técnicos UY y quería consultarte por:\n\nEmpresa:\nCantidad de personas:\nQué necesito:\n");
 document.getElementById('mailBtn').href=mailHref;
+document.getElementById('linkedinBtn').href=CFG.linkedin;
 document.getElementById('footMail').href=mailHref;
 document.getElementById('footLinkedIn').href=CFG.linkedin;
 document.getElementById('locLine').textContent=CFG.location;
