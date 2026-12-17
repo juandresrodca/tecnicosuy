@@ -1,6 +1,6 @@
 # Técnicos UY
 
-Landing de una sola página de **Técnicos UY** — soporte IT, Microsoft 365, ciberseguridad y
+Landing de una sola página de **Técnicos UY**  soporte IT, Microsoft 365, ciberseguridad y
 automatización en remoto para pymes de Uruguay y LATAM, por **Juan Rodríguez** (14 años en IT
 enterprise, Intel / SAP).
 
