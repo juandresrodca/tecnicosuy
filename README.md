@@ -9,11 +9,6 @@ enterprise, Intel / SAP).
 La web funciona como **capa de credibilidad**: convierte a quien llega desde propuestas de
 Workana/Upwork, LinkedIn y WhatsApp, priorizando confianza, claridad y un CTA directo al email soporte@tecnicosuy.com.uy, sin exponer un número de teléfono.
 
-## Stack
-
-HTML / CSS / JS **estático y self-contained**. Sin frameworks, sin build, sin dependencias de
-instalación. Única dependencia externa: Google Fonts (Sora, Inter, JetBrains Mono). Se despliega
-en **GitHub Pages** con dominio propio.
 
 ## Estructura
 
